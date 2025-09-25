@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio - Monisha Velusamy</title>
+  <style>
+    * {margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif;}
+    body {background: #f4f4f9; color: #333; line-height: 1.6;}
+    header {background: linear-gradient(to right, #182848, #4b6cb7); color: #fff; padding: 20px 0; text-align: center;}
+    header h1 {font-size: 2.5rem;}
+    header p {font-size: 1.2rem;}
+    section {display: none; padding: 50px 20px; max-width: 900px; margin: auto;}
+    section.active {display: block;}
+    h2 {text-align: center; margin-bottom: 20px; color: #182848;}
+    .content {background: #fff; padding: 30px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);}
+    ul {list-style-type: square; margin: 10px 0 0 20px;}
+    .skills-list {display: flex; flex-wrap: wrap; justify-content: center;}
+    .skills-list span {background: #4b6cb7; color: #fff; padding: 8px 12px; border-radius: 20px; margin: 5px; font-size: 0.9rem;}
+    .nav-buttons {text-align: center; margin-top: 20px;}
+    .btn {background: #4b6cb7; color: #fff; padding: 10px 20px; border: none; border-radius: 25px; cursor: pointer; font-size: 1rem;}
+    .btn:hover {background: #182848;}
+    footer {background: #182848; color: #fff; text-align: center; padding: 15px 0; margin-top: 30px;}
+    .contact a {color: #4b6cb7; text-decoration: none; font-weight: bold;}
+    .contact a:hover {text-decoration: underline;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Monisha Velusamy</h1>
+    <p>IT Graduate | Aspiring AI & ML Engineer | Python Developer</p>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="active">
+    <div class="content">
+      <h2>About Me</h2>
+      <p>
+        I am an IT graduate with a passion for Artificial Intelligence, Machine Learning, 
+        and Software Development. I have completed certifications in Generative AI, 
+        Deep Learning, NLP, Prompt Engineering, and Python Programming.  
+        I am also experienced in SQL, UI/UX design basics, and problem solving through coding challenges.  
+        My goal is to build impactful solutions by combining my technical knowledge with creativity.
+      </p>
+      <div class="nav-buttons">
+        <button class="btn" onclick="nextSection(1)">Next</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="content">
+      <h2>Skills</h2>
+      <div class="skills-list">
+        <span>Python</span>
+        <span>SQL</span>
+        <span>Java</span>
+        <span>Artificial Intelligence</span>
+        <span>Machine Learning</span>
+        <span>Deep Learning</span>
+        <span>NLP</span>
+        <span>Prompt Engineering</span>
+        <span>Data Visualization</span>
+        <span>UI/UX Basics</span>
+        <span>Problem Solving</span>
+      </div>
+      <div class="nav-buttons">
+        <button class="btn" onclick="nextSection(2)">Next</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <div class="content">
+      <h2>Projects & Certifications</h2>
+      <ul>
+        <li>AI-Powered Animal Detection & Alert System (Mini Project Idea)</li>
+        <li>Speech Enabled Drug Safety System – Conference Paper</li>
+        <li>Certification in Generative AI (Guvi - Swait Learnothon)</li>
+        <li>Deep Learning & NLP (Infosys Springboard)</li>
+        <li>Python Basics (HackerRank + Spoken Tutorial)</li>
+        <li>Prompt Engineering (Infosys Springboard)</li>
+        <li>Building Creative Confidence (Pragathi)</li>
+      </ul>
+      <div class="nav-buttons">
+        <button class="btn" onclick="nextSection(3)">Next</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="content">
+      <h2>Contact Me</h2>
+      <p>Email: <a href="mailto:monishavelusamy@example.com">monishavelusamy@example.com</a></p>
+      <p>LinkedIn: <a href="https://linkedin.com" target="_blank">linkedin.com/in/monishavelusamy</a></p>
+      <p>GitHub: <a href="https://github.com" target="_blank">github.com/monishavelusamy</a></p>
+      <div class="nav-buttons">
+        <button class="btn" onclick="restart()">Back to Start</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Monisha Velusamy | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function nextSection(index) {
+      let sections = document.querySelectorAll("section");
+      sections.forEach((sec, i) => {
+        sec.classList.remove("active");
+        if (i === index) sec.classList.add("active");
+      });
+    }
+    function restart() {
+      let sections = document.querySelectorAll("section");
+      sections.forEach(sec => sec.classList.remove("active"));
+      sections[0].classList.add("active");
+    }
+  </script>
+</body>
+</html>
